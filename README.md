@@ -1,4 +1,5 @@
 ## My C Library
+# ⚠️ I’m archiving this project because human coding may no longer make sense. In a few weeks, models may be able to write better code from scratch than we can store now. Should we store ideas?
 
 > Copyright (c) 2018-2024, Augusto Damasceno.  
 > All rights reserved.   
